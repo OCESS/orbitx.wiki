@@ -1,3 +1,11 @@
+Here is the presentation link:
+
+https://docs.google.com/presentation/d/1m9ZJdg2pP9SQvtR6vtnHgDV0wPoeQogtzX-TKqKZL8k/edit
+
+Here is the poster link:
+
+https://docs.google.com/drawings/d/1aPXqJtRKOMBg44xRx2AsW7mRqFLAB13fPMH4r7jzNto/edit
+
 Need in our poster:
 
 tech overview (more detail in presentation)
